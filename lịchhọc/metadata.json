@@ -1,0 +1,6 @@
+{
+  "name": "LịchHọc",
+  "description": "Ứng dụng quản lý lịch dạy và thời khóa biểu học tập đa vai trò theo hướng tối giản, hiện đại.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
